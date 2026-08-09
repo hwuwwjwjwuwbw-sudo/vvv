@@ -1,3 +1,4 @@
+<!-- PERSONALIZE THE PERSONAL OBJECT BELOW BEFORE DEPLOYING -->
 <!doctype html>
 <html lang="en">
 <head>
@@ -84,7 +85,7 @@
         <div style="font-weight:700;color:white">❤️ Relationship Quest</div>
         <div class="badge">Progress: <span id="progressText">█░░░░░░░░</span></div>
       </div>
-      <div style="font-size:11px;color:var(--muted)">Make it feel like a cute mini-game — apologies included.</div>
+      <div style="font-size:11px;color:var(--muted)">A small, playful way to say sorry — with a real heart behind it.</div>
     </div>
     <div style="flex:1"></div>
     <div class="counters" aria-hidden="false">
@@ -108,12 +109,12 @@
     <div class="center">
       <div style="text-align:center">
         <h1 id="gameTitle">THE VERY SERIOUS APOLOGY QUEST ❤️</h1>
-        <div class="subtitle">A completely unnecessary interactive adventure created by your boyfriend.</div>
-        <div class="tiny" style="margin-top:6px">Difficulty: Extremely easy · Emotional damage: Hopefully reversible · Boyfriend accountability: Finally installed</div>
+        <div class="subtitle">A completely unnecessary interactive adventure made by me.</div>
+        <div class="tiny" style="margin-top:6px">Difficulty: Extremely easy · Emotional damage: Hopefully reversible · Accountability: I'm working on it</div>
       </div>
       <div style="height:8px"></div>
       <div class="loading-box">
-        <div class="tiny">Ready to say something important... but make it cute.</div>
+        <div class="tiny">Ready to say something important... but make it gentle.</div>
         <div style="height:10px"></div>
         <button class="big-btn" id="startBtn">START THE QUEST</button>
       </div>
@@ -127,7 +128,7 @@
       <div class="loading-box">
         <div id="loadingMessage">Loading apology…</div>
         <div style="height:12px"></div>
-        <div class="tiny">Please wait — this installs accountability quietly in the background.</div>
+        <div class="tiny">Installing a little honesty and some humility...</div>
       </div>
     </div>
   </section>
@@ -147,11 +148,11 @@
 
       <div style="display:flex;flex-direction:column;gap:12px">
         <div style="background:var(--glass);border-radius:10px;padding:12px;color:var(--muted)">
-          Welcome to the Apology Lab. Click things. Be gentle.
+          Welcome. Click things. If you need quiet, take it slow.
         </div>
         <div id="apologyReveal" style="display:none;background:linear-gradient(90deg,#061026,#0a1630);padding:12px;border-radius:10px;color:#fff">
-          <div style="font-weight:700">Fine. Let's do this properly.</div>
-          <div style="margin-top:8px">I was wrong. I know I hurt you. And I'm genuinely sorry.</div>
+          <div style="font-weight:700">Alright. Let's do this properly.</div>
+          <div style="margin-top:8px">I was wrong. I know I hurt you. I'm genuinely sorry.</div>
           <div style="height:8px"></div>
           <button class="big-btn" id="openRoom2">OPEN THE NEXT ROOM →</button>
         </div>
@@ -182,15 +183,15 @@
 
   <section id="room3" class="screen" aria-hidden="true">
     <div class="center">
-      <div style="font-weight:700">The Terrible Boyfriend Quiz</div>
+      <div style="font-weight:700">The Small, Honest Quiz</div>
       <div class="quiz" id="quizArea">
         <div id="quizQuestion" style="font-weight:600">Question</div>
         <div class="choices" id="choices"></div>
       </div>
       <div style="height:12px"></div>
       <div id="quizDone" style="display:none;text-align:center">
-        <div style="font-weight:700">Okay… she passed.</div>
-        <div>Now it's my turn to pass something.</div>
+        <div style="font-weight:700">Okay… you passed.</div>
+        <div>Now it's my turn to show I've learned.</div>
         <div style="height:8px"></div>
         <button class="big-btn" id="toRoom4">→</button>
       </div>
@@ -229,7 +230,7 @@
       <div style="height:12px"></div>
       <div id="promisesDone" style="display:none">
         <div style="font-weight:700">3/3 promises collected.</div>
-        <div>Wow. Look at me. Learning things.</div>
+        <div>Thank you for staying. I'll keep proving it with actions.</div>
         <div style="height:8px"></div>
         <button class="big-btn" id="toRoom6">ONE LAST LEVEL →</button>
       </div>
@@ -252,8 +253,8 @@
   <section id="final" class="screen" aria-hidden="true">
     <div class="final center">
       <div style="font-weight:700;font-size:20px">Okay. No more games.</div>
-      <div style="max-width:720px;color:var(--muted);line-height:1.4;margin-top:10px">
-        I made all of this because I wanted to make you smile. But underneath all the stupid little puzzles and jokes, I really am sorry. I know I hurt you. I know saying sorry doesn't instantly make everything okay. I'm not asking you to forget. I'm not asking you to pretend it didn't happen. I'm just asking if, when you're ready, you might let me try to make things right.
+      <div style="max-width:720px;color:var(--muted);line-height:1.5;margin-top:10px">
+        Jill — gumawa ako nito para mapasaya ka kahit sandali. Pero seryoso: pasensya na talaga. I messed up, at alam kong hindi agad mawawala ang sakit. I'm not asking you to forget. I'm not asking you to pretend it didn't happen. I'm just asking, when you're ready, kung puwede, hayaan mo akong subukan iayos ito.
       </div>
       <div style="height:12px"></div>
       <div style="font-weight:700">Can we try again, <span id="finalName"></span>?</div>
@@ -272,14 +273,15 @@
 </div>
 
 <script>
+/* PERSONALIZE THE PERSONAL OBJECT BELOW BEFORE DEPLOYING */
 const PERSONAL = {
-  herName: "HER NAME",
-  nickname: "HER NICKNAME",
-  memory1: "That time we got caught in the rain and danced anyway.",
-  memory2: "Your ridiculous pancake-flipping skill on lazy Sundays.",
-  memory3: "How you hum the theme song when you're focused.",
-  favoriteThingAboutHer: "the way you care fiercely about people",
-  finalMessage: "I love you more than my mistakes. I'll show you, not just say it."
+  herName: "Jill",
+  nickname: "Jill",
+  memory1: "our rainy day dance where we laughed like fools",
+  memory2: "the pancakes you flipped like a pro on lazy mornings",
+  memory3: "how you hum when you're focused",
+  favoriteThingAboutHer: "how deeply you care for people",
+  finalMessage: "Thank you for listening. I love you. I'll keep trying to be better — at listening, at caring, and at being someone you can trust."
 };
 /* End personalization */
 
@@ -294,7 +296,7 @@ const PERSONAL = {
     skipAnim: false
   };
 
-  const saveKey = 'apologyQuest_v1';
+  const saveKey = 'apologyQuest_v2';
   function save() {
     try {
       localStorage.setItem(saveKey, JSON.stringify({
@@ -323,7 +325,7 @@ const PERSONAL = {
     location.reload();
   }
 
-  // DOM
+  // DOM refs
   const screens = document.querySelectorAll('.screen');
   const startBtn = document.getElementById('startBtn');
   const loadingMessage = document.getElementById('loadingMessage');
@@ -405,7 +407,7 @@ const PERSONAL = {
   // Start flow
   startBtn.addEventListener('click', () => {
     setScreen('loading');
-    playSequence(["Loading apology…", "Installing accountability…", "Checking if boyfriend is still stupid…", "Okay. We're ready."], () => {
+    playSequence(["Loading apology…", "Installing accountability…", "Checking if I'm actually listening…", "Okay. Ready."], () => {
       setScreen('room1');
     });
   });
@@ -447,7 +449,7 @@ const PERSONAL = {
   });
   brainBtn.addEventListener('click', () => {
     showLabPop("Searching for common sense…");
-    setTimeout(() => showLabPop("Found 3%.", 1200), 900);
+    setTimeout(() => showLabPop("Found a little — trying to grow more.", 1200), 900);
   });
   trashCan.addEventListener('click', () => {
     const b = document.createElement('button');
@@ -487,7 +489,7 @@ const PERSONAL = {
 
   apologyPaper.addEventListener('click', () => {
     apologyReveal.style.display = 'block';
-    showToast("Achievement Unlocked: Boyfriend finally admits he was wrong.");
+    showToast("Achievement: I said I'm sorry.");
     save();
   });
 
@@ -496,13 +498,13 @@ const PERSONAL = {
     initRoom2();
   });
 
-  // ROOM 2
+  // ROOM 2: hearts with sincere messages
   const heartMessages = [
-    "One thing I love about you: " + PERSONAL.favoriteThingAboutHer,
-    "A memory I keep thinking about: " + PERSONAL.memory1,
-    "Something you do that makes me smile: " + PERSONAL.memory3,
-    "One of my favorite moments with you: " + PERSONAL.memory2,
-    "Something I never want you to doubt: you matter to me."
+    "Jill — pasensya na sa lahat. I'm sorry for everything I've done. I know I hurt you.",
+    "I'm trying to do better. Sinusubukan kong magbago at mag-listen nang mas mabuti.",
+    "One memory I keep: " + PERSONAL.memory1 + ". I miss that. I'm sorry I took it for granted.",
+    "I love how you " + PERSONAL.favoriteThingAboutHer + ". I don't want to mess that up — I'm learning.",
+    "I never want you to doubt how much you matter. I'm trying, and I will keep trying. Sana makita mo 'yan."
   ];
 
   function initRoom2() {
@@ -539,11 +541,11 @@ const PERSONAL = {
     updateFoundCount();
     memoryPopup.style.display = 'block';
     memoryPopup.innerHTML = '<div style="font-weight:700">❤️</div><div style="margin-top:8px">' + heartMessages[i] + '</div>';
-    setTimeout(() => memoryPopup.style.display = 'none', 2200);
-    showToast("You found a memory!");
+    setTimeout(() => memoryPopup.style.display = 'none', 2600);
+    showToast("You found a memory.");
     save();
     if (state.heartsFound >= 5) {
-      showToast("Achievement Unlocked: Memory Collector");
+      showToast("Achievement: Memory Collector");
       document.getElementById('toRoom3').disabled = false;
     }
   }
@@ -557,9 +559,9 @@ const PERSONAL = {
     initQuiz();
   });
 
-  // QUIZ
+  // QUIZ: keep it light but clear
   const quiz = [
-    { q: "Who was wrong?", choices: ["You", "The moon", "Mercury retrograde", "Me"], correct: 3, wrongMsg: "Nice try 😂 But we both know the answer." },
+    { q: "Who was wrong?", choices: ["You", "The moon", "Mercury retrograde", "Me"], correct: 3, wrongMsg: "Nice try — it's on me." },
     { q: "What should I have done?", choices: ["Listen", "Communicate", "Think before reacting", "All of the above"], correct: 3 },
     { q: "What is an apology supposed to come with?", choices: ["Excuses", "Promises I won't keep", "Actual change", "A dramatic PowerPoint"], correct: 2 }
   ];
@@ -590,10 +592,10 @@ const PERSONAL = {
       const els = document.querySelectorAll('.choice');
       els[idx].classList.add('wrong');
       setTimeout(() => els[idx].classList.remove('wrong'), 500);
-      showToast(q.wrongMsg || "Nice try 😂");
+      showToast(q.wrongMsg || "Nice try");
       return;
     }
-    showToast("CORRECT.");
+    showToast("Correct.");
     quizIndex++;
     if (quizIndex >= quiz.length) {
       quizArea.style.display = 'none';
@@ -605,15 +607,15 @@ const PERSONAL = {
 
   toRoom4.addEventListener('click', () => setScreen('room4'));
 
-  // LOCKED HEART
+  // LOCKED HEART behavior (respectful for yes/no)
   yesChance.addEventListener('click', () => {
-    showToast("WAIT… You actually pressed yes?");
-    lockMessage.textContent = "Okay. Don't make me cry.";
+    showToast("Wait... you actually pressed yes?");
+    lockMessage.textContent = "Okay. Don't make me cry. Thank you.";
     continueAfterLock.style.display = 'inline-block';
     setTimeout(() => continueAfterLock.focus(), 100);
   });
   noChance.addEventListener('click', () => {
-    lockMessage.textContent = "That's okay. You don't owe me a yes. I know an apology doesn't automatically fix what I did.";
+    lockMessage.textContent = "That's okay. You don't owe me a yes. I know an apology doesn't instantly fix things.";
     continueAfterLock.style.display = 'inline-block';
     setTimeout(() => continueAfterLock.focus(), 100);
   });
@@ -637,9 +639,9 @@ const PERSONAL = {
     panel.style.background = 'rgba(0,0,0,0.2)';
     panel.style.borderRadius = '8px';
     panel.innerHTML = {
-      listen: '<div style="font-weight:700">I\'ll listen.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">I\'ll listen instead of immediately trying to defend myself.</div>',
-      actions: '<div style="font-weight:700">Actions.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">I know saying sorry is easy. I want my actions to prove it.</div>',
-      patience: '<div style="font-weight:700">Patience.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">I won\'t expect you to instantly be okay just because I apologized.</div>'
+      listen: '<div style="font-weight:700">I will listen.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">I will try to hear you first before defending myself.</div>',
+      actions: '<div style="font-weight:700">Actions.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">Saying sorry is not enough — I want to show change through what I do.</div>',
+      patience: '<div style="font-weight:700">Patience.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">I will not expect you to be okay instantly. I will give you time.</div>'
     }[key];
     box.appendChild(panel);
     showToast("Promise collected");
@@ -651,18 +653,18 @@ const PERSONAL = {
 
   toRoom6.addEventListener('click', () => { setScreen('room6'); updateBossUI(); });
 
-  // BOSS
+  // BOSS fight
   function updateBossUI() {
     healthBar.style.width = state.bossHealth + '%';
     if (state.bossHealth > 80) bossMsg.textContent = "Still being stubborn.";
     else if (state.bossHealth > 60) bossMsg.textContent = "Starting to understand.";
-    else if (state.bossHealth > 40) bossMsg.textContent = "Okay, excuses are disappearing.";
-    else if (state.bossHealth > 20) bossMsg.textContent = "Character development detected.";
-    else if (state.bossHealth > 0) bossMsg.textContent = "We're almost there.";
-    else bossMsg.textContent = "BOSS DEFEATED. The real final boss was my inability to admit when I was wrong.";
+    else if (state.bossHealth > 40) bossMsg.textContent = "Excuses fading.";
+    else if (state.bossHealth > 20) bossMsg.textContent = "Some real growth happening.";
+    else if (state.bossHealth > 0) bossMsg.textContent = "Almost there.";
+    else bossMsg.textContent = "BOSS DEFEATED. The real final boss was my pride. I'm sorry.";
     if (state.bossHealth <= 0) {
       attackBoss.disabled = true;
-      setTimeout(() => { setScreen('final'); showToast("Quest Complete ❤️"); }, 1200);
+      setTimeout(() => { setScreen('final'); showToast("Quest complete."); }, 1200);
     }
     save();
   }
@@ -676,17 +678,17 @@ const PERSONAL = {
   farmSnacks.addEventListener('click', () => {
     const cur = Number(statSnack.textContent) || 0;
     statSnack.textContent = cur + 1;
-    showToast("Snacks thrown! (🍪)");
+    showToast("Snack thrown! 🍪");
   });
 
   // FINAL
   finalYes.addEventListener('click', () => {
     celebrate();
-    endMessage.innerHTML = '<div style="font-weight:700">QUEST COMPLETE ❤️</div><div>You said yes. Okay… now I really have to prove I deserve it.</div><div style="height:8px"></div><div style="font-weight:600">' + PERSONAL.finalMessage + '</div><div style="height:8px"></div><div style="font-size:13px;color:var(--muted)">Achievement Unlocked: Second Chance ❤️</div>';
+    endMessage.innerHTML = '<div style="font-weight:700">Thank you.</div><div>You said yes. I will work hard to deserve it.</div><div style="height:8px"></div><div style="font-weight:600">' + PERSONAL.finalMessage + '</div>';
     save();
   });
   finalNo.addEventListener('click', () => {
-    endMessage.innerHTML = '<div style="font-weight:700">Okay.</div><div style="color:var(--muted)">I understand. You don\'t owe me forgiveness. Take your time.</div><div style="height:8px"></div><div><button class="big-btn" id="playAgain">PLAY AGAIN</button> <button class="menu-btn" id="closeQuest">CLOSE THE QUEST</button></div>';
+    endMessage.innerHTML = '<div style="font-weight:700">Okay.</div><div style="color:var(--muted)">I understand. You don\'t owe me forgiveness. Take the time you need.</div><div style="height:8px"></div><div><button class="big-btn" id="playAgain">PLAY AGAIN</button> <button class="menu-btn" id="closeQuest">CLOSE THE QUEST</button></div>';
     setTimeout(() => {
       const playAgain = document.getElementById('playAgain');
       const closeQuest = document.getElementById('closeQuest');
@@ -695,7 +697,7 @@ const PERSONAL = {
     }, 50);
   });
 
-  // fun & utility
+  // little extras
   function celebrate() {
     for (let i = 0; i < 40; i++) {
       const el = document.createElement('div');
@@ -726,19 +728,20 @@ const PERSONAL = {
     spawnSoundTone(520, 0.08);
   }
 
-  secretBtn.addEventListener('click', () => { showToast("You found me. 🫢"); showFakeError("ERROR: Girlfriend is too cute."); });
+  // secret & faux error
+  secretBtn.addEventListener('click', () => { showToast("You found me. 🫢"); showFakeError("ERROR: You're too amazing."); });
   secretBtn.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') secretBtn.click(); });
 
   function showFakeError(msg) {
     const modal = document.createElement('div');
     modal.style.position = 'fixed'; modal.style.left = '50%'; modal.style.top = '20%'; modal.style.transform = 'translateX(-50%)'; modal.style.background = 'linear-gradient(180deg,#1a1c2a,#0b0d17)'; modal.style.color = 'white'; modal.style.padding = '16px'; modal.style.borderRadius = '12px'; modal.style.zIndex = 9999; modal.style.boxShadow = '0 12px 40px rgba(0,0,0,0.7)';
-    modal.innerHTML = '<div style="font-weight:700">' + msg + '</div><div style="height:8px"></div><div style="color:var(--muted)">Technical note: too many adorable vibes detected. Reduce cuteness by 0%?</div><div style="height:12px"></div><div style="display:flex;gap:8px"><button class="big-btn">Dismiss</button></div>';
+    modal.innerHTML = '<div style="font-weight:700">' + msg + '</div><div style="height:8px"></div><div style="color:var(--muted)">Technical note: too many lovely vibes detected.</div><div style="height:12px"></div><div style="display:flex;gap:8px"><button class="big-btn">Dismiss</button></div>';
     document.body.appendChild(modal);
     modal.querySelector('button').addEventListener('click', () => modal.remove());
     setTimeout(() => modal.remove(), 5600);
   }
 
-  // sounds
+  // audio helpers (light)
   let audioCtx, osc;
   function playTune() { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); const o = audioCtx.createOscillator(); const g = audioCtx.createGain(); o.connect(g); g.connect(audioCtx.destination); o.type = 'sine'; o.frequency.value = 220; g.gain.value = 0.02; o.start(); osc = { osc: o, gain: g }; musicToggle.textContent = 'Music Off'; }
   function stopTune() { if (osc) { try { osc.osc.stop(); } catch (e) {} osc = null; } musicToggle.textContent = 'Music On'; }
@@ -760,7 +763,7 @@ const PERSONAL = {
 
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') menu.style.display = 'none'; });
 
-  // restore or set up
+  // restore or initialize
   if (state.room && state.room !== 'start') {
     setTimeout(() => {
       if (state.room === 'loading') setScreen('loading'); else setScreen(state.room);
@@ -771,7 +774,7 @@ const PERSONAL = {
   }
 
   document.querySelectorAll('.big-btn, .menu-btn, .small-btn').forEach(b => { b.addEventListener('mouseenter', () => spawnSoundTone(520, 0.05)); });
-  setTimeout(() => showToast("Achievement Unlocked: You actually read all of this ❤️", 3000), 10000);
+  setTimeout(() => showToast("You found a small surprise: thank you for reading.", 3000), 10000);
   document.querySelectorAll('.object, .box, .heart').forEach(el => el.setAttribute('tabindex', '0'));
 
   nameHere.textContent = PERSONAL.nickname || PERSONAL.herName;
