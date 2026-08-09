@@ -1,26 +1,13 @@
-<!-- PERSONALIZE THE PERSONAL OBJECT BELOW BEFORE DEPLOYING -->
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>THE VERY SERIOUS APOLOGY QUEST ❤️</title>
+<title>A Small Apology Game ❤️</title>
 <style>
-  :root{
-    --bg:#0f1226;
-    --panel:#0f1724;
-    --accent:#ff6b9f;
-    --muted:#9aa2c6;
-    --glass: rgba(255,255,255,0.04);
-    --card: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
-    --ok:#5eead4;
-  }
-  html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#eef2ff;background:
-    radial-gradient(1200px 600px at 10% 10%, rgba(255,107,159,0.06), transparent),
-    radial-gradient(900px 700px at 90% 90%, rgba(94,234,212,0.03), transparent),
-    var(--bg);
-  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
-  #app{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:18px;}
+  :root{--bg:#0f1226;--panel:#0f1724;--accent:#ff6b9f;--muted:#9aa2c6;--glass: rgba(255,255,255,0.04);--card: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));--ok:#5eead4}
+  html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#eef2ff;background:radial-gradient(1200px 600px at 10% 10%, rgba(255,107,159,0.06), transparent),radial-gradient(900px 700px at 90% 90%, rgba(94,234,212,0.03), transparent),var(--bg);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+  #app{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:18px}
   .hud{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:40;width:calc(100% - 36px);max-width:960px;background:var(--glass);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:12px;backdrop-filter:blur(6px);box-shadow:0 6px 20px rgba(0,0,0,0.5)}
   .counters{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:13px}
   .menu-btn{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:6px 8px;border-radius:8px;cursor:pointer}
@@ -63,13 +50,7 @@
   .starfield{position:absolute;inset:0;pointer-events:none}
   .floating-heart{position:fixed;bottom:12px;right:12px;opacity:.9}
   .badge{background:rgba(0,0,0,0.3);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:12px}
-  @media (max-width:640px){
-    .lab{grid-template-columns:1fr}
-    .lab-scene{height:300px}
-    .heart{width:40px;height:40px}
-    .hud{padding:8px}
-    .screen{padding:16px;margin-top:100px}
-  }
+  @media (max-width:640px){.lab{grid-template-columns:1fr}.lab-scene{height:300px}.heart{width:40px;height:40px}.hud{padding:8px}.screen{padding:16px;margin-top:100px}}
   .secret{position:absolute;top:8px;left:8px;opacity:.06;font-size:10px}
   .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:linear-gradient(90deg,#ff8fb1,#ff6b9f);color:white;padding:10px 14px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.45);z-index:60;display:none}
   .toast.show{display:block;animation:pop .36s}
@@ -79,13 +60,13 @@
 </head>
 <body>
 <div id="app" aria-live="polite">
-  <div class="hud" role="status" aria-label="Relationship Quest Heads up display">
+  <div class="hud" role="status" aria-label="HUD">
     <div style="display:flex;flex-direction:column">
       <div style="display:flex;gap:8px;align-items:center">
-        <div style="font-weight:700;color:white">❤️ Relationship Quest</div>
+        <div style="font-weight:700;color:white">A Small Apology Game</div>
         <div class="badge">Progress: <span id="progressText">█░░░░░░░░</span></div>
       </div>
-      <div style="font-size:11px;color:var(--muted)">A small, playful way to say sorry — with a real heart behind it.</div>
+      <div style="font-size:11px;color:var(--muted)">A short, honest interactive note for Jill.</div>
     </div>
     <div style="flex:1"></div>
     <div class="counters" aria-hidden="false">
@@ -108,34 +89,34 @@
   <section id="start" class="screen active" aria-labelledby="gameTitle">
     <div class="center">
       <div style="text-align:center">
-        <h1 id="gameTitle">THE VERY SERIOUS APOLOGY QUEST ❤️</h1>
-        <div class="subtitle">A completely unnecessary interactive adventure made by me.</div>
-        <div class="tiny" style="margin-top:6px">Difficulty: Extremely easy · Emotional damage: Hopefully reversible · Accountability: I'm working on it</div>
+        <h1 id="gameTitle">A Small Apology Game ❤️</h1>
+        <div class="subtitle">A gentle interactive note for Jill.</div>
+        <div class="tiny" style="margin-top:6px">Short, simple, and honest.</div>
       </div>
       <div style="height:8px"></div>
       <div class="loading-box">
-        <div class="tiny">Ready to say something important... but make it gentle.</div>
+        <div class="tiny">Open with honesty.</div>
         <div style="height:10px"></div>
         <button class="big-btn" id="startBtn">START THE QUEST</button>
       </div>
       <div style="height:8px"></div>
-      <div class="tiny">Tip: Use keyboard (Tab, Enter) — everything is accessible.</div>
+      <div class="tiny">Tip: keyboard accessible (Tab, Enter)</div>
     </div>
   </section>
 
   <section id="loading" class="screen" aria-hidden="true">
     <div class="center">
       <div class="loading-box">
-        <div id="loadingMessage">Loading apology…</div>
+        <div id="loadingMessage">Okay... let's do this.</div>
         <div style="height:12px"></div>
-        <div class="tiny">Installing a little honesty and some humility...</div>
+        <div class="tiny">Preparing a short message.</div>
       </div>
     </div>
   </section>
 
   <section id="room1" class="screen" aria-hidden="true">
     <div class="lab">
-      <div class="lab-scene" id="labScene" aria-label="Apology Lab scene">
+      <div class="lab-scene" id="labScene" aria-label="Apology Lab">
         <div class="objects" style="position:relative;z-index:2">
           <button class="object" id="excuseMachine" tabindex="0" aria-label="Excuse Machine">🧪<div style="font-size:12px;margin-top:6px">Excuse Machine</div></button>
           <button class="object" id="apologyPaper" tabindex="0" aria-label="Apology Paper">📝<div style="font-size:12px;margin-top:6px">Apology Paper</div></button>
@@ -143,18 +124,15 @@
           <button class="object" id="trashCan" tabindex="0" aria-label="Trash Can">🚮<div style="font-size:12px;margin-top:6px">Trash Can</div></button>
         </div>
         <div id="labPop" class="pop" style="display:none"></div>
-        <div style="position:absolute;right:16px;bottom:8px;color:var(--muted);font-size:12px">Excuse inventory: 0</div>
       </div>
 
       <div style="display:flex;flex-direction:column;gap:12px">
-        <div style="background:var(--glass);border-radius:10px;padding:12px;color:var(--muted)">
-          Welcome. Click things. If you need quiet, take it slow.
-        </div>
+        <div style="background:var(--glass);border-radius:10px;padding:12px;color:var(--muted)">Start with the obvious.</div>
         <div id="apologyReveal" style="display:none;background:linear-gradient(90deg,#061026,#0a1630);padding:12px;border-radius:10px;color:#fff">
-          <div style="font-weight:700">Alright. Let's do this properly.</div>
-          <div style="margin-top:8px">I was wrong. I know I hurt you. I'm genuinely sorry.</div>
+          <div style="font-weight:700">Jill, I'm sorry.</div>
+          <div style="margin-top:8px" id="apologyText">I know I hurt you. I could've handled things better, and I'm sorry.</div>
           <div style="height:8px"></div>
-          <button class="big-btn" id="openRoom2">OPEN THE NEXT ROOM →</button>
+          <button class="big-btn" id="openRoom2">Keep going</button>
         </div>
       </div>
     </div>
@@ -162,15 +140,12 @@
 
   <section id="room2" class="screen" aria-hidden="true">
     <div style="display:flex;justify-content:space-between;align-items:center">
-      <div style="font-weight:700;color:white">Room 2 — The Memory Hunt</div>
+      <div style="font-weight:700;color:white">The Memory Hunt</div>
       <div class="tiny" id="foundCount">Hearts found: 0 / 5</div>
     </div>
-    <div class="night" id="nightScene" role="application" aria-label="Memory hunt night scene">
+    <div class="night" id="nightScene" role="application" aria-label="Memory hunt scene">
       <svg class="starfield" width="100%" height="100%" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true">
         <defs><radialGradient id="g" r="50%"><stop stop-color="#fff" stop-opacity="0.9"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
-        <circle cx="60" cy="40" r="1.2" fill="#fff" opacity="0.9"/>
-        <circle cx="120" cy="80" r="0.9" fill="#fff" opacity="0.8"/>
-        <circle cx="400" cy="40" r="1.6" fill="#fff" opacity="0.85"/>
       </svg>
     </div>
     <div style="height:12px"></div>
@@ -183,7 +158,7 @@
 
   <section id="room3" class="screen" aria-hidden="true">
     <div class="center">
-      <div style="font-weight:700">The Small, Honest Quiz</div>
+      <div style="font-weight:700">Small, honest quiz</div>
       <div class="quiz" id="quizArea">
         <div id="quizQuestion" style="font-weight:600">Question</div>
         <div class="choices" id="choices"></div>
@@ -191,7 +166,7 @@
       <div style="height:12px"></div>
       <div id="quizDone" style="display:none;text-align:center">
         <div style="font-weight:700">Okay… you passed.</div>
-        <div>Now it's my turn to show I've learned.</div>
+        <div>Now it's time for the next step.</div>
         <div style="height:8px"></div>
         <button class="big-btn" id="toRoom4">→</button>
       </div>
@@ -202,35 +177,35 @@
     <div class="center">
       <div class="locked">
         <div class="big-heart">🔒💖</div>
-        <div style="font-weight:700">This door isn't locked with a code.</div>
-        <div style="color:var(--muted)">It's locked with a question.</div>
+        <div style="font-weight:700">A honest question</div>
+        <div style="color:var(--muted)">No pressure. Just truth.</div>
         <div style="height:8px"></div>
-        <div style="font-weight:600">Do you think I deserve another chance, <span id="nameHere"></span>?</div>
+        <div style="font-weight:600" id="lockQuestion">If I'm still not ready, why don't I want to lose you?</div>
         <div class="two-btns">
-          <button class="big-btn" id="yesChance">YES ❤️</button>
-          <button class="small-btn" id="noChance">NO 💔</button>
+          <button class="big-btn" id="yesChance">YES</button>
+          <button class="small-btn" id="noChance">NO</button>
         </div>
         <div id="lockMessage" style="margin-top:10px;color:var(--muted)"></div>
         <div style="height:12px"></div>
-        <button class="big-btn" id="continueAfterLock" style="display:none">LET ME FINISH →</button>
+        <button class="big-btn" id="continueAfterLock" style="display:none">Continue</button>
       </div>
     </div>
   </section>
 
   <section id="room5" class="screen" aria-hidden="true">
     <div class="center">
-      <div style="font-weight:700">The Promise Puzzle</div>
-      <div style="font-size:13px;color:var(--muted)">Open all three boxes in any order.</div>
+      <div style="font-weight:700">Promises (personal goals)</div>
+      <div style="font-size:13px;color:var(--muted)">Open each box to see a small goal.</div>
       <div style="height:12px"></div>
       <div class="boxes" id="promiseBoxes">
         <div class="box" data-key="listen" tabindex="0">LISTEN</div>
-        <div class="box" data-key="actions" tabindex="0">ACTIONS</div>
-        <div class="box" data-key="patience" tabindex="0">PATIENCE</div>
+        <div class="box" data-key="actions" tabindex="0">DO BETTER</div>
+        <div class="box" data-key="patience" tabindex="0">GIVE IT TIME</div>
       </div>
       <div style="height:12px"></div>
       <div id="promisesDone" style="display:none">
         <div style="font-weight:700">3/3 promises collected.</div>
-        <div>Thank you for staying. I'll keep proving it with actions.</div>
+        <div>Thank you. I'll keep showing it with actions.</div>
         <div style="height:8px"></div>
         <button class="big-btn" id="toRoom6">ONE LAST LEVEL →</button>
       </div>
@@ -239,29 +214,27 @@
 
   <section id="room6" class="screen" aria-hidden="true">
     <div class="center boss">
-      <div style="font-weight:700">FINAL BOSS</div>
-      <div style="font-size:13px;color:var(--muted)">Boss: MY OWN STUPIDITY</div>
+      <div style="font-weight:700">FINAL STEP</div>
+      <div style="font-size:13px;color:var(--muted)">Things I Need To Work On</div>
       <div class="health" aria-hidden="true"><div id="healthBar" class="health-bar"></div></div>
-      <div id="bossMsg" style="font-weight:600">Still being stubborn.</div>
+      <div id="bossMsg" style="font-weight:600">Still figuring things out.</div>
       <div style="height:8px"></div>
-      <button class="big-btn" id="attackBoss">ATTACK WITH ACCOUNTABILITY</button>
+      <button class="big-btn" id="attackBoss">Keep working</button>
       <div style="height:8px"></div>
-      <button class="menu-btn" id="farmSnacks">Throw snacks at boss (🍪)</button>
+      <button class="menu-btn" id="farmSnacks">Throw snacks (🍪)</button>
     </div>
   </section>
 
   <section id="final" class="screen" aria-hidden="true">
     <div class="final center">
-      <div style="font-weight:700;font-size:20px">Okay. No more games.</div>
-      <div style="max-width:720px;color:var(--muted);line-height:1.5;margin-top:10px">
-        Jill — gumawa ako nito para mapasaya ka kahit sandali. Pero seryoso: pasensya na talaga. I messed up, at alam kong hindi agad mawawala ang sakit. I'm not asking you to forget. I'm not asking you to pretend it didn't happen. I'm just asking, when you're ready, kung puwede, hayaan mo akong subukan iayos ito.
-      </div>
+      <div style="font-weight:700;font-size:20px">For Jill</div>
+      <div style="max-width:720px;color:var(--muted);line-height:1.5;margin-top:10px" id="finalText">I'm sorry for hurting you. I'm still working on myself and trying to do better. I'm still not ready, but I also don't want to lose you. I don't want to pretend I'm ready just because I'm scared of losing you. I just wanted to be honest with you.</div>
       <div style="height:12px"></div>
-      <div style="font-weight:700">Can we try again, <span id="finalName"></span>?</div>
+      <div style="font-weight:700">Can we be honest, Jill?</div>
       <div style="height:10px"></div>
       <div class="two-btns">
-        <button class="big-btn" id="finalYes">YES ❤️</button>
-        <button class="small-btn" id="finalNo">NO</button>
+        <button class="big-btn" id="finalYes">I understand</button>
+        <button class="small-btn" id="finalNo">Close</button>
       </div>
       <div id="endMessage" style="margin-top:12px;"></div>
     </div>
@@ -273,59 +246,82 @@
 </div>
 
 <script>
-/* PERSONALIZE THE PERSONAL OBJECT BELOW BEFORE DEPLOYING */
+/* PERSONAL SETTINGS */
 const PERSONAL = {
   herName: "Jill",
   nickname: "Jill",
-  memory1: "our rainy day dance where we laughed like fools",
-  memory2: "the pancakes you flipped like a pro on lazy mornings",
-  memory3: "how you hum when you're focused",
-  favoriteThingAboutHer: "how deeply you care for people",
-  finalMessage: "Thank you for listening. I love you. I'll keep trying to be better — at listening, at caring, and at being someone you can trust."
+  memory1: "a quiet moment we shared",
+  memory2: "a silly morning we laughed",
+  memory3: "a small thing you do that brightens my day",
+  favoriteThingAboutHer: "how you show care",
+  finalMessage: "Thank you for listening. I will keep working on myself."
 };
-/* End personalization */
 
 (function () {
+  // State
   const state = {
     room: 'start',
     heartsFound: 0,
     memoriesFound: new Set(),
-    promises: { listen: false, actions: false, patience: false },
+    promises: {listen:false,actions:false,patience:false},
     bossHealth: 100,
     musicOn: false,
     skipAnim: false
   };
 
-  const saveKey = 'apologyQuest_v2';
-  function save() {
-    try {
-      localStorage.setItem(saveKey, JSON.stringify({
-        room: state.room,
-        heartsFound: state.heartsFound,
-        memoriesFound: Array.from(state.memoriesFound),
-        promises: state.promises,
-        bossHealth: state.bossHealth
-      }));
-    } catch (e) {}
-  }
-  function load() {
-    try {
-      const s = JSON.parse(localStorage.getItem(saveKey));
-      if (s) {
-        state.room = s.room || state.room;
-        state.heartsFound = s.heartsFound || 0;
-        state.memoriesFound = new Set(s.memoriesFound || []);
-        state.promises = s.promises || state.promises;
-        state.bossHealth = (typeof s.bossHealth === 'number') ? s.bossHealth : state.bossHealth;
-      }
-    } catch (e) {}
-  }
-  function resetAll() {
-    try { localStorage.removeItem(saveKey); } catch (e) {}
-    location.reload();
-  }
+  const saveKey = 'apologyQuest_filled_v1';
+  function save(){ try{ localStorage.setItem(saveKey, JSON.stringify({ room: state.room, heartsFound: state.heartsFound, memoriesFound: Array.from(state.memoriesFound), promises: state.promises, bossHealth: state.bossHealth })); }catch(e){} }
+  function load(){ try{ const s = JSON.parse(localStorage.getItem(saveKey)); if (s){ state.room = s.room || state.room; state.heartsFound = s.heartsFound || 0; state.memoriesFound = new Set(s.memoriesFound || []); state.promises = s.promises || state.promises; state.bossHealth = (typeof s.bossHealth === 'number') ? s.bossHealth : state.bossHealth; } }catch(e){} }
+  function resetAll(){ try{ localStorage.removeItem(saveKey); }catch(e){} location.reload(); }
 
-  // DOM refs
+  // Filled lines & messages
+  const LOADING_LINES = ["Okay... let's do this.","Trying to find the right words.","No excuses this time.","Almost there."];
+  const LAB_POP_LINES = { excuseUnavailable: "I don't want to make excuses.", excuseGood: "Yeah. Let's leave the excuses out of this.", brainSearching: "Thinking...", brainFound: "I know what I actually need to say.", tossDone: "Okay. No more excuses." };
+  const ROOM1 = { hint: "Start with the obvious.", apologyHeadline: "Jill, I'm sorry.", apologyText: "I know I hurt you. I could've handled things better, and I'm sorry.", openRoom2Label: "Keep going" };
+
+  const HEART_MESSAGES = [
+    "I know I hurt you.",
+    "I'm not going to make excuses for it.",
+    "I know saying sorry doesn't fix everything.",
+    "I'm still working on myself.",
+    "I'm trying to do better."
+  ];
+
+  const QUIZ = [
+    { q: "What should I do instead of making excuses?", choices: ["Blame the situation","Avoid the conversation","Pretend it didn't happen","Take responsibility"], correct: 3, wrongMsg: "No. I don't want to avoid it or make excuses." },
+    { q: "Does saying sorry make everything okay?", choices: ["Yes","If I say it enough","Maybe","No"], correct: 3, wrongMsg: "No. I know an apology doesn't automatically fix everything." },
+    { q: "What am I actually trying to do?", choices: ["Make you forgive me","Make everything go back to normal","Work on myself and do better","Pretend I'm already okay"], correct: 2, wrongMsg: "That's not really it. I'm trying to work on myself and do better." }
+  ];
+
+  const LOCKED = { question: "If I'm still not ready, why don't I want to lose you?", yesMessage: "Because I still care about you. I'm not ready, but I don't want you to think that means I don't care.", noMessage: "I think the honest answer is that I still care about you. I'm just still figuring things out.", continueLabel: "Continue" };
+
+  const PROMISES = {
+    listen: { title: "Listen", text: "I need to listen better instead of always trying to explain myself." },
+    actions: { title: "Do better", text: "I'm trying to actually do better, not just say it." },
+    patience: { title: "Give it time", text: "I know I'm still working on myself. I don't have everything figured out yet." }
+  };
+
+  const BOSS = {
+    name: "Things I Need To Work On",
+    status: {
+      high: "Still figuring things out.",
+      midHigh: "Getting there.",
+      mid: "Still working on it.",
+      low: "Trying to do better.",
+      nearDead: "Almost there.",
+      dead: "I know what I need to work on."
+    },
+    attackLabel: "Keep working"
+  };
+
+  const FINAL = {
+    headline: "For Jill",
+    paragraph: "I'm sorry for hurting you. I'm still working on myself and trying to do better. I'm still not ready, but I also don't want to lose you. I don't want to pretend I'm ready just because I'm scared of losing you. I just wanted to be honest with you.",
+    yesLabel: "I understand",
+    noLabel: "Close"
+  };
+
+  // UI refs
   const screens = document.querySelectorAll('.screen');
   const startBtn = document.getElementById('startBtn');
   const loadingMessage = document.getElementById('loadingMessage');
@@ -374,420 +370,170 @@ const PERSONAL = {
 
   load();
 
-  function showToast(msg, time = 2400) {
-    toast.textContent = msg;
-    toast.classList.add('show');
-    setTimeout(() => toast.classList.remove('show'), time);
-  }
-
-  function setScreen(id) {
-    screens.forEach(s => s.classList.remove('active'));
-    const el = document.getElementById(id);
-    if (el) el.classList.add('active');
-    state.room = id;
-    save();
-    updateProgress();
-  }
-
-  function updateProgress() {
-    const map = {
-      start: '█░░░░░░░░',
-      loading: '██░░░░░░░',
-      room1: '███░░░░░░',
-      room2: '████░░░░',
-      room3: '█████░░░',
-      room4: '██████░░',
-      room5: '███████░',
-      room6: '████████░',
-      final: '█████████'
-    };
-    progressText.textContent = map[state.room] || '█░░░░░░░░';
-  }
+  function showToast(msg,time=2200){ toast.textContent = msg; toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'), time); }
+  function setScreen(id){ screens.forEach(s=>s.classList.remove('active')); const el=document.getElementById(id); if(el) el.classList.add('active'); state.room=id; save(); updateProgress();}
+  function updateProgress(){ const map={start:'█░░░░░░░░',loading:'██░░░░░░░',room1:'███░░░░░░',room2:'████░░░░',room3:'█████░░░',room4:'██████░░',room5:'███████░',room6:'████████░',final:'█████████'}; progressText.textContent = map[state.room]||'█░░░░░░░░'; }
 
   // Start flow
-  startBtn.addEventListener('click', () => {
+  startBtn.addEventListener('click', ()=> {
     setScreen('loading');
-    playSequence(["Loading apology…", "Installing accountability…", "Checking if I'm actually listening…", "Okay. Ready."], () => {
+    playSequence(LOADING_LINES, ()=> {
+      document.getElementById('apologyText').textContent = ROOM1.apologyText;
       setScreen('room1');
     });
   });
-
-  function playSequence(lines, done) {
-    let i = 0;
-    loadingMessage.textContent = lines[0];
-    if (state.skipAnim) { loadingMessage.textContent = lines[lines.length - 1]; done(); return; }
-    const t = setInterval(() => {
-      i++;
-      if (i < lines.length) loadingMessage.textContent = lines[i];
-      else { clearInterval(t); setTimeout(done, 500); }
-    }, 900);
+  function playSequence(lines, done){
+    let i=0;
+    loadingMessage.textContent = lines[0] || "";
+    if (state.skipAnim){ loadingMessage.textContent = lines[lines.length-1] || ""; done(); return; }
+    const t = setInterval(()=>{ i++; if (i<lines.length) loadingMessage.textContent = lines[i] || ""; else { clearInterval(t); setTimeout(done,500); } }, 900);
   }
 
-  // menu
-  menuToggle.addEventListener('click', () => {
-    const open = menu.style.display === 'block';
-    menu.style.display = open ? 'none' : 'block';
-    menuToggle.setAttribute('aria-expanded', String(!open));
-  });
-  restartBtn.addEventListener('click', () => {
-    if (confirm('Restart the quest? Progress will reset.')) resetAll();
-  });
-  musicToggle.addEventListener('click', () => {
-    state.musicOn = !state.musicOn;
-    musicToggle.textContent = state.musicOn ? 'Music Off' : 'Music On';
-    if (state.musicOn) playTune(); else stopTune();
-  });
-  skipAnimBtn.addEventListener('click', () => {
-    state.skipAnim = !state.skipAnim;
-    skipAnimBtn.textContent = state.skipAnim ? 'Skip animation (ON)' : 'Skip animation';
+  // Menu
+  menuToggle.addEventListener('click', ()=>{ const open = menu.style.display === 'block'; menu.style.display = open ? 'none':'block'; menuToggle.setAttribute('aria-expanded', String(!open)); });
+  restartBtn.addEventListener('click', ()=> { if(confirm('Restart the quest? Progress will reset.')) resetAll(); });
+  musicToggle.addEventListener('click', ()=> { state.musicOn = !state.musicOn; musicToggle.textContent = state.musicOn? 'Music Off':'Music On'; if(state.musicOn) playTune(); else stopTune(); });
+  skipAnimBtn.addEventListener('click', ()=> { state.skipAnim = !state.skipAnim; skipAnimBtn.textContent = state.skipAnim? 'Skip animation (ON)':'Skip animation'; });
+
+  // Lab interactions
+  excuseMachine.addEventListener('click', ()=> { showLabPop(LAB_POP_LINES.excuseUnavailable); setTimeout(()=> showLabPop(LAB_POP_LINES.excuseGood, 1200), 900); });
+  brainBtn.addEventListener('click', ()=> { showLabPop(LAB_POP_LINES.brainSearching); setTimeout(()=> showLabPop(LAB_POP_LINES.brainFound, 1200), 900); });
+  trashCan.addEventListener('click', ()=> {
+    const b=document.createElement('button'); b.textContent = "My excuses"; b.className='big-btn'; b.style.padding='8px 10px'; b.addEventListener('click', ()=> { tossExcuses(); b.remove(); }); labPop.innerHTML=''; labPop.style.display='block'; labPop.appendChild(b);
   });
 
-  // lab interactions
-  excuseMachine.addEventListener('click', () => {
-    showLabPop("ERROR 404 — Excuses are not available.");
-    setTimeout(() => showLabPop("Good. We don't need them.", 1200), 900);
-  });
-  brainBtn.addEventListener('click', () => {
-    showLabPop("Searching for common sense…");
-    setTimeout(() => showLabPop("Found a little — trying to grow more.", 1200), 900);
-  });
-  trashCan.addEventListener('click', () => {
-    const b = document.createElement('button');
-    b.textContent = "My excuses";
-    b.className = "big-btn";
-    b.style.padding = "8px 10px";
-    b.addEventListener('click', () => { tossExcuses(); b.remove(); });
-    labPop.innerHTML = '';
-    labPop.style.display = 'block';
-    labPop.appendChild(b);
-  });
+  function showLabPop(msg, hideAfter=1200){ labPop.style.display='block'; labPop.textContent = msg || ""; setTimeout(()=> labPop.style.display='none', hideAfter); }
+  function tossExcuses(){ const scene=document.getElementById('labScene'); for(let i=0;i<6;i++){ const e=document.createElement('div'); e.textContent="Excuse"; e.style.position='absolute'; e.style.left=(50+(Math.random()*200-100))+'px'; e.style.top=(60+Math.random()*120)+'px'; e.style.padding='6px 8px'; e.style.background='rgba(255,255,255,0.06)'; e.style.borderRadius='8px'; e.style.transform='rotate('+(Math.random()*30-15)+'deg)'; scene.appendChild(e); setTimeout(()=>{ e.style.transition='transform 800ms, top 800ms, left 800ms, opacity 600ms'; e.style.top='260px'; e.style.left='280px'; e.style.opacity='0'; }, 50 + i*60); setTimeout(()=>e.remove(), 1200 + i*80); } setTimeout(()=> showLabPop(LAB_POP_LINES.tossDone), 900); }
 
-  function showLabPop(msg, hideAfter = 1200) {
-    labPop.style.display = 'block';
-    labPop.textContent = msg;
-    setTimeout(() => labPop.style.display = 'none', hideAfter);
-  }
+  apologyPaper.addEventListener('click', ()=> { apologyReveal.style.display='block'; showToast("Note: I said I'm sorry."); save(); });
+  openRoom2.addEventListener('click', ()=> { setScreen('room2'); initRoom2(); });
 
-  function tossExcuses() {
-    const scene = document.getElementById('labScene');
-    for (let i = 0; i < 6; i++) {
-      const e = document.createElement('div');
-      e.textContent = "Excuse";
-      e.style.position = 'absolute';
-      e.style.left = (50 + (Math.random() * 200 - 100)) + 'px';
-      e.style.top = (60 + Math.random() * 120) + 'px';
-      e.style.padding = '6px 8px';
-      e.style.background = 'rgba(255,255,255,0.06)';
-      e.style.borderRadius = '8px';
-      e.style.transform = 'rotate(' + (Math.random() * 30 - 15) + 'deg)';
-      scene.appendChild(e);
-      setTimeout(() => { e.style.transition = 'transform 800ms, top 800ms, left 800ms, opacity 600ms'; e.style.top = '260px'; e.style.left = '280px'; e.style.opacity = '0'; }, 50 + i * 60);
-      setTimeout(() => e.remove(), 1200 + i * 80);
-    }
-    setTimeout(() => showLabPop("Okay. No excuses."), 900);
-  }
-
-  apologyPaper.addEventListener('click', () => {
-    apologyReveal.style.display = 'block';
-    showToast("Achievement: I said I'm sorry.");
-    save();
-  });
-
-  openRoom2.addEventListener('click', () => {
-    setScreen('room2');
-    initRoom2();
-  });
-
-  // ROOM 2: hearts with sincere messages
-  const heartMessages = [
-    "Jill — pasensya na sa lahat. I'm sorry for everything I've done. I know I hurt you.",
-    "I'm trying to do better. Sinusubukan kong magbago at mag-listen nang mas mabuti.",
-    "One memory I keep: " + PERSONAL.memory1 + ". I miss that. I'm sorry I took it for granted.",
-    "I love how you " + PERSONAL.favoriteThingAboutHer + ". I don't want to mess that up — I'm learning.",
-    "I never want you to doubt how much you matter. I'm trying, and I will keep trying. Sana makita mo 'yan."
-  ];
-
-  function initRoom2() {
-    nameHere.textContent = PERSONAL.nickname || PERSONAL.herName;
-    finalName.textContent = PERSONAL.nickname || PERSONAL.herName;
-    nightScene.querySelectorAll('.heart').forEach(h => h.remove());
-    const positions = [
-      { left: '10%', top: '20%' },
-      { left: '75%', top: '18%' },
-      { left: '55%', top: '55%' },
-      { left: '25%', top: '68%' },
-      { left: '84%', top: '65%' }
-    ];
-    for (let i = 0; i < 5; i++) {
-      const h = document.createElement('div');
-      h.className = 'heart wiggle';
-      h.style.left = positions[i].left;
-      h.style.top = positions[i].top;
-      h.setAttribute('data-i', String(i));
-      h.setAttribute('tabindex', '0');
-      h.innerHTML = '<svg viewBox="0 0 24 24" fill="' + (i % 2 ? '#ff6b9f' : '#ffb6c9') + '" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s-7-4.35-9-7.1C-0.1 10.4 3 6 6 6c1.9 0 3.1 1.2 3.6 2 0.5-.8 1.7-2 3.6-2 3 0 6.1 4.4 3 7.9C19 16.65 12 21 12 21z"/></svg>';
+  // ROOM 2: hearts
+  function initRoom2(){
+    nameHere.textContent = PERSONAL.nickname || PERSONAL.herName || "";
+    finalName.textContent = PERSONAL.nickname || PERSONAL.herName || "";
+    nightScene.querySelectorAll('.heart').forEach(h=>h.remove());
+    const positions = [{left:'10%',top:'20%'},{left:'75%',top:'18%'},{left:'55%',top:'55%'},{left:'25%',top:'68%'},{left:'84%',top:'65%'}];
+    for(let i=0;i<5;i++){
+      const h=document.createElement('div');
+      h.className='heart wiggle';
+      h.style.left = positions[i].left; h.style.top = positions[i].top;
+      h.setAttribute('data-i', String(i)); h.setAttribute('tabindex','0');
+      h.innerHTML = '<svg viewBox="0 0 24 24" fill="'+(i%2? '#ff6b9f':'#ffb6c9')+'" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s-7-4.35-9-7.1C-0.1 10.4 3 6 6 6c1.9 0 3.1 1.2 3.6 2 0.5-.8 1.7-2 3.6-2 3 0 6.1 4.4 3 7.9C19 16.65 12 21 12 21z"/></svg>';
       nightScene.appendChild(h);
       h.addEventListener('click', onHeartClick);
-      h.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') onHeartClick.call(h, e); });
+      h.addEventListener('keydown', (e)=>{ if(e.key==='Enter' || e.key===' ') onHeartClick.call(h,e); });
     }
     updateFoundCount();
   }
-
-  function onHeartClick(e) {
+  function onHeartClick(e){
     const i = Number(this.getAttribute('data-i'));
     if (state.memoriesFound.has(i)) return;
-    state.memoriesFound.add(i);
-    state.heartsFound = state.memoriesFound.size;
-    updateFoundCount();
-    memoryPopup.style.display = 'block';
-    memoryPopup.innerHTML = '<div style="font-weight:700">❤️</div><div style="margin-top:8px">' + heartMessages[i] + '</div>';
-    setTimeout(() => memoryPopup.style.display = 'none', 2600);
-    showToast("You found a memory.");
+    state.memoriesFound.add(i); state.heartsFound = state.memoriesFound.size; updateFoundCount();
+    memoryPopup.style.display='block';
+    memoryPopup.innerHTML = '<div style="font-weight:700">Note</div><div style="margin-top:8px">' + (HEART_MESSAGES[i] || "") + '</div>';
+    setTimeout(()=> memoryPopup.style.display='none', 2600);
+    showToast("You found a message.");
     save();
-    if (state.heartsFound >= 5) {
-      showToast("Achievement: Memory Collector");
-      document.getElementById('toRoom3').disabled = false;
-    }
+    if (state.heartsFound >= 5){ showToast("All memories found."); document.getElementById('toRoom3').disabled = false; }
   }
+  function updateFoundCount(){ foundCount.textContent = 'Hearts found: ' + state.heartsFound + ' / 5'; }
 
-  function updateFoundCount() {
-    foundCount.textContent = 'Hearts found: ' + state.heartsFound + ' / 5';
-  }
+  toRoom3.addEventListener('click', ()=> { setScreen('room3'); initQuiz(); });
 
-  toRoom3.addEventListener('click', () => {
-    setScreen('room3');
-    initQuiz();
-  });
-
-  // QUIZ: keep it light but clear
-  const quiz = [
-    { q: "Who was wrong?", choices: ["You", "The moon", "Mercury retrograde", "Me"], correct: 3, wrongMsg: "Nice try — it's on me." },
-    { q: "What should I have done?", choices: ["Listen", "Communicate", "Think before reacting", "All of the above"], correct: 3 },
-    { q: "What is an apology supposed to come with?", choices: ["Excuses", "Promises I won't keep", "Actual change", "A dramatic PowerPoint"], correct: 2 }
-  ];
+  // QUIZ
   let quizIndex = 0;
-  function initQuiz() {
-    quizIndex = 0;
-    quizDone.style.display = 'none';
-    quizArea.style.display = 'block';
-    renderQuiz();
-  }
-  function renderQuiz() {
-    const q = quiz[quizIndex];
-    quizQuestion.textContent = q.q;
-    choicesEl.innerHTML = '';
-    q.choices.forEach((c, idx) => {
-      const d = document.createElement('div');
-      d.className = 'choice';
-      d.setAttribute('tabindex', '0');
-      d.innerHTML = '<div>' + String.fromCharCode(65 + idx) + '. ' + c + '</div>';
-      choicesEl.appendChild(d);
-      d.addEventListener('click', () => handleChoice(idx));
-      d.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') handleChoice(idx); });
-    });
-  }
-  function handleChoice(idx) {
-    const q = quiz[quizIndex];
-    if (idx !== q.correct) {
-      const els = document.querySelectorAll('.choice');
-      els[idx].classList.add('wrong');
-      setTimeout(() => els[idx].classList.remove('wrong'), 500);
-      showToast(q.wrongMsg || "Nice try");
-      return;
-    }
-    showToast("Correct.");
-    quizIndex++;
-    if (quizIndex >= quiz.length) {
-      quizArea.style.display = 'none';
-      quizDone.style.display = 'block';
-    } else {
-      renderQuiz();
-    }
-  }
+  function initQuiz(){ quizIndex=0; quizDone.style.display='none'; quizArea.style.display='block'; renderQuiz(); }
+  function renderQuiz(){ const q = QUIZ[quizIndex]; quizQuestion.textContent = q.q || ""; choicesEl.innerHTML=''; q.choices.forEach((c, idx)=>{ const d=document.createElement('div'); d.className='choice'; d.setAttribute('tabindex','0'); d.innerHTML = '<div>' + String.fromCharCode(65+idx) + '. ' + c + '</div>'; choicesEl.appendChild(d); d.addEventListener('click', ()=> handleChoice(idx)); d.addEventListener('keydown',(e)=>{ if(e.key==='Enter'||e.key===' ') handleChoice(idx); }); }); }
+  function handleChoice(idx){ const q = QUIZ[quizIndex]; if (idx !== q.correct){ const els = document.querySelectorAll('.choice'); els[idx].classList.add('wrong'); setTimeout(()=>els[idx].classList.remove('wrong'),500); showToast(q.wrongMsg || "Try again"); return; } showToast("Correct."); quizIndex++; if (quizIndex >= QUIZ.length){ quizArea.style.display='none'; quizDone.style.display='block'; } else renderQuiz(); }
 
-  toRoom4.addEventListener('click', () => setScreen('room4'));
+  toRoom4.addEventListener('click', ()=> setScreen('room4'));
 
-  // LOCKED HEART behavior (respectful for yes/no)
-  yesChance.addEventListener('click', () => {
-    showToast("Wait... you actually pressed yes?");
-    lockMessage.textContent = "Okay. Don't make me cry. Thank you.";
-    continueAfterLock.style.display = 'inline-block';
-    setTimeout(() => continueAfterLock.focus(), 100);
-  });
-  noChance.addEventListener('click', () => {
-    lockMessage.textContent = "That's okay. You don't owe me a yes. I know an apology doesn't instantly fix things.";
-    continueAfterLock.style.display = 'inline-block';
-    setTimeout(() => continueAfterLock.focus(), 100);
-  });
-  continueAfterLock.addEventListener('click', () => setScreen('room5'));
+  // LOCKED HEART
+  yesChance.addEventListener('click', ()=> { showToast(LOCKED.yesMessage || ""); lockMessage.textContent = LOCKED.yesMessage || ""; continueAfterLock.style.display='inline-block'; setTimeout(()=> continueAfterLock.focus(),100); });
+  noChance.addEventListener('click', ()=> { showToast(LOCKED.noMessage || ""); lockMessage.textContent = LOCKED.noMessage || ""; continueAfterLock.style.display='inline-block'; setTimeout(()=> continueAfterLock.focus(),100); });
+  continueAfterLock.addEventListener('click', ()=> setScreen('room5'));
 
   // PROMISES
-  promiseBoxes.addEventListener('click', (e) => {
-    const box = e.target.closest('.box');
-    if (!box) return;
-    const key = box.dataset.key;
-    if (state.promises[key]) return;
-    state.promises[key] = true;
-    box.classList.add('opened');
-    const panel = document.createElement('div');
-    panel.style.position = 'absolute';
-    panel.style.top = '8px';
-    panel.style.left = '8px';
-    panel.style.right = '8px';
-    panel.style.bottom = '8px';
-    panel.style.padding = '8px';
-    panel.style.background = 'rgba(0,0,0,0.2)';
-    panel.style.borderRadius = '8px';
-    panel.innerHTML = {
-      listen: '<div style="font-weight:700">I will listen.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">I will try to hear you first before defending myself.</div>',
-      actions: '<div style="font-weight:700">Actions.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">Saying sorry is not enough — I want to show change through what I do.</div>',
-      patience: '<div style="font-weight:700">Patience.</div><div style="font-size:13px;color:var(--muted);margin-top:6px">I will not expect you to be okay instantly. I will give you time.</div>'
-    }[key];
+  promiseBoxes.addEventListener('click', (e)=> {
+    const box = e.target.closest('.box'); if (!box) return;
+    const key = box.dataset.key; if (state.promises[key]) return;
+    state.promises[key] = true; box.classList.add('opened');
+    const panel = document.createElement('div'); panel.style.position='absolute'; panel.style.top='8px'; panel.style.left='8px'; panel.style.right='8px'; panel.style.bottom='8px'; panel.style.padding='8px'; panel.style.background='rgba(0,0,0,0.2)'; panel.style.borderRadius='8px';
+    const content = { listen: PROMISES.listen, actions: PROMISES.actions, patience: PROMISES.patience }[key] || {title:"", text:""};
+    panel.innerHTML = '<div style="font-weight:700">' + (content.title || "") + '</div><div style="font-size:13px;color:var(--muted);margin-top:6px">' + (content.text || "") + '</div>';
     box.appendChild(panel);
     showToast("Promise collected");
     save();
-    if (Object.values(state.promises).every(Boolean)) {
-      promisesDone.style.display = 'block';
-    }
+    if (Object.values(state.promises).every(Boolean)) promisesDone.style.display='block';
   });
+  toRoom6.addEventListener('click', ()=> { setScreen('room6'); updateBossUI(); });
 
-  toRoom6.addEventListener('click', () => { setScreen('room6'); updateBossUI(); });
-
-  // BOSS fight
-  function updateBossUI() {
+  // BOSS
+  function updateBossUI(){
     healthBar.style.width = state.bossHealth + '%';
-    if (state.bossHealth > 80) bossMsg.textContent = "Still being stubborn.";
-    else if (state.bossHealth > 60) bossMsg.textContent = "Starting to understand.";
-    else if (state.bossHealth > 40) bossMsg.textContent = "Excuses fading.";
-    else if (state.bossHealth > 20) bossMsg.textContent = "Some real growth happening.";
-    else if (state.bossHealth > 0) bossMsg.textContent = "Almost there.";
-    else bossMsg.textContent = "BOSS DEFEATED. The real final boss was my pride. I'm sorry.";
-    if (state.bossHealth <= 0) {
-      attackBoss.disabled = true;
-      setTimeout(() => { setScreen('final'); showToast("Quest complete."); }, 1200);
-    }
+    if (state.bossHealth > 80) bossMsg.textContent = BOSS.status.high || "";
+    else if (state.bossHealth > 60) bossMsg.textContent = BOSS.status.midHigh || "";
+    else if (state.bossHealth > 40) bossMsg.textContent = BOSS.status.mid || "";
+    else if (state.bossHealth > 20) bossMsg.textContent = BOSS.status.low || "";
+    else if (state.bossHealth > 0) bossMsg.textContent = BOSS.status.nearDead || "";
+    else bossMsg.textContent = BOSS.status.dead || "";
+    if (state.bossHealth <= 0){ attackBoss.disabled = true; setTimeout(()=>{ setScreen('final'); showToast("Final step reached."); }, 1200); }
     save();
   }
-  attackBoss.addEventListener('click', () => {
+  attackBoss.addEventListener('click', ()=> {
     if (state.bossHealth <= 0) return;
-    const dmg = Math.floor(Math.random() * 18) + 8;
-    state.bossHealth = Math.max(0, state.bossHealth - dmg);
-    spawnTiny("+", { x: window.innerWidth / 2, y: window.innerHeight / 2 });
+    const dmg = Math.floor(Math.random()*18)+8; state.bossHealth = Math.max(0, state.bossHealth - dmg);
+    spawnTiny("+", {x: window.innerWidth/2, y: window.innerHeight/2});
     updateBossUI();
   });
-  farmSnacks.addEventListener('click', () => {
-    const cur = Number(statSnack.textContent) || 0;
-    statSnack.textContent = cur + 1;
-    showToast("Snack thrown! 🍪");
-  });
+  farmSnacks.addEventListener('click', ()=> { const cur = Number(statSnack.textContent) || 0; statSnack.textContent = cur + 1; showToast("Snack thrown!"); });
 
   // FINAL
-  finalYes.addEventListener('click', () => {
-    celebrate();
-    endMessage.innerHTML = '<div style="font-weight:700">Thank you.</div><div>You said yes. I will work hard to deserve it.</div><div style="height:8px"></div><div style="font-weight:600">' + PERSONAL.finalMessage + '</div>';
-    save();
+  finalYes.addEventListener('click', ()=> {
+    celebrate(); endMessage.innerHTML = '<div style="font-weight:700">Thanks for reading.</div><div>' + (PERSONAL.finalMessage || "") + '</div>'; save();
   });
-  finalNo.addEventListener('click', () => {
-    endMessage.innerHTML = '<div style="font-weight:700">Okay.</div><div style="color:var(--muted)">I understand. You don\'t owe me forgiveness. Take the time you need.</div><div style="height:8px"></div><div><button class="big-btn" id="playAgain">PLAY AGAIN</button> <button class="menu-btn" id="closeQuest">CLOSE THE QUEST</button></div>';
-    setTimeout(() => {
-      const playAgain = document.getElementById('playAgain');
-      const closeQuest = document.getElementById('closeQuest');
-      playAgain.addEventListener('click', () => resetAll());
-      closeQuest.addEventListener('click', () => { try { window.close(); } catch (e) {} showToast("You can close the tab whenever you like."); });
-    }, 50);
+  finalNo.addEventListener('click', ()=> {
+    endMessage.innerHTML = '<div style="font-weight:700">Okay.</div><div style="color:var(--muted)">I understand. Take the time you need.</div><div style="height:8px"></div><div><button class="big-btn" id="playAgain">PLAY AGAIN</button> <button class="menu-btn" id="closeQuest">CLOSE</button></div>';
+    setTimeout(()=>{ const playAgain=document.getElementById('playAgain'); const closeQuest=document.getElementById('closeQuest'); playAgain.addEventListener('click', ()=> resetAll()); closeQuest.addEventListener('click', ()=> { try{ window.close(); }catch(e){} showToast("You can close the tab whenever you like."); }); },50);
   });
 
-  // little extras
-  function celebrate() {
-    for (let i = 0; i < 40; i++) {
-      const el = document.createElement('div');
-      el.textContent = "💖";
-      el.style.position = 'fixed';
-      el.style.left = (50 + (Math.random() * 80 - 40)) + '%';
-      el.style.bottom = '0px';
-      el.style.fontSize = (12 + Math.random() * 28) + 'px';
-      el.style.pointerEvents = 'none';
-      el.style.zIndex = 999;
-      document.body.appendChild(el);
-      const dur = 2000 + Math.random() * 1200;
-      el.animate([{ transform: 'translateY(0) rotate(0deg)', opacity: 1 }, { transform: 'translateY(-' + (200 + Math.random() * 300) + 'px) rotate(' + (Math.random() * 360) + 'deg)', opacity: 0 }], { duration: dur, easing: 'cubic-bezier(.2,.8,.2,1)' });
-      setTimeout(() => el.remove(), dur + 40);
-    }
-    for (let i = 0; i < 30; i++) {
-      const c = document.createElement('div');
-      c.style.position = 'fixed';
-      c.style.left = (10 + Math.random() * 80) + '%';
-      c.style.top = (10 + Math.random() * 60) + '%';
-      c.style.width = c.style.height = (6 + Math.random() * 10) + 'px';
-      c.style.background = ['#ff6b9f', '#ffb6c9', '#5eead4', '#ffd166'][Math.floor(Math.random() * 4)];
-      c.style.transform = 'rotate(' + (Math.random() * 360) + 'deg)';
-      c.style.zIndex = 999;
-      document.body.appendChild(c);
-      setTimeout(() => c.remove(), 2400 + Math.random() * 1600);
-    }
+  // extras
+  function celebrate(){
+    for(let i=0;i<40;i++){ const el=document.createElement('div'); el.textContent="💖"; el.style.position='fixed'; el.style.left=(50+(Math.random()*80-40))+'%'; el.style.bottom='0px'; el.style.fontSize=(12+Math.random()*28)+'px'; el.style.pointerEvents='none'; el.style.zIndex=999; document.body.appendChild(el); const dur=2000+Math.random()*1200; el.animate([{transform:'translateY(0) rotate(0deg)', opacity:1},{transform:'translateY(-'+(200+Math.random()*300)+'px) rotate('+ (Math.random()*360) +'deg)', opacity:0}], {duration:dur, easing:'cubic-bezier(.2,.8,.2,1)'}); setTimeout(()=>el.remove(), dur+40); }
+    for(let i=0;i<30;i++){ const c=document.createElement('div'); c.style.position='fixed'; c.style.left=(10+Math.random()*80)+'%'; c.style.top=(10+Math.random()*60)+'%'; c.style.width=c.style.height=(6+Math.random()*10)+'px'; c.style.background=['#ff6b9f','#ffb6c9','#5eead4','#ffd166'][Math.floor(Math.random()*4)]; c.style.transform='rotate('+ (Math.random()*360) +'deg)'; c.style.zIndex=999; document.body.appendChild(c); setTimeout(()=>c.remove(), 2400+Math.random()*1600); }
     spawnSoundTone(520, 0.08);
   }
 
-  // secret & faux error
-  secretBtn.addEventListener('click', () => { showToast("You found me. 🫢"); showFakeError("ERROR: You're too amazing."); });
-  secretBtn.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') secretBtn.click(); });
+  secretBtn.addEventListener('click', ()=> { showToast("You found a small surprise."); showFakeError("ERROR: Too many good vibes."); });
+  secretBtn.addEventListener('keydown', (e)=> { if (e.key==='Enter' || e.key===' ') secretBtn.click(); });
 
-  function showFakeError(msg) {
-    const modal = document.createElement('div');
-    modal.style.position = 'fixed'; modal.style.left = '50%'; modal.style.top = '20%'; modal.style.transform = 'translateX(-50%)'; modal.style.background = 'linear-gradient(180deg,#1a1c2a,#0b0d17)'; modal.style.color = 'white'; modal.style.padding = '16px'; modal.style.borderRadius = '12px'; modal.style.zIndex = 9999; modal.style.boxShadow = '0 12px 40px rgba(0,0,0,0.7)';
-    modal.innerHTML = '<div style="font-weight:700">' + msg + '</div><div style="height:8px"></div><div style="color:var(--muted)">Technical note: too many lovely vibes detected.</div><div style="height:12px"></div><div style="display:flex;gap:8px"><button class="big-btn">Dismiss</button></div>';
-    document.body.appendChild(modal);
-    modal.querySelector('button').addEventListener('click', () => modal.remove());
-    setTimeout(() => modal.remove(), 5600);
-  }
+  function showFakeError(msg){ const modal=document.createElement('div'); modal.style.position='fixed'; modal.style.left='50%'; modal.style.top='20%'; modal.style.transform='translateX(-50%)'; modal.style.background='linear-gradient(180deg,#1a1c2a,#0b0d17)'; modal.style.color='white'; modal.style.padding='16px'; modal.style.borderRadius='12px'; modal.style.zIndex=9999; modal.style.boxShadow='0 12px 40px rgba(0,0,0,0.7)'; modal.innerHTML='<div style="font-weight:700">'+(msg||"")+'</div><div style="height:8px"></div><div style="color:var(--muted)">A small note: take your time.</div><div style="height:12px"></div><div style="display:flex;gap:8px"><button class="big-btn">Dismiss</button></div>'; document.body.appendChild(modal); modal.querySelector('button').addEventListener('click', ()=> modal.remove()); setTimeout(()=>modal.remove(), 5600); }
 
-  // audio helpers (light)
+  // audio helpers (optional)
   let audioCtx, osc;
-  function playTune() { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); const o = audioCtx.createOscillator(); const g = audioCtx.createGain(); o.connect(g); g.connect(audioCtx.destination); o.type = 'sine'; o.frequency.value = 220; g.gain.value = 0.02; o.start(); osc = { osc: o, gain: g }; musicToggle.textContent = 'Music Off'; }
-  function stopTune() { if (osc) { try { osc.osc.stop(); } catch (e) {} osc = null; } musicToggle.textContent = 'Music On'; }
-  function spawnSoundTone(freq, dur = 0.12) {
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    const o = audioCtx.createOscillator(), g = audioCtx.createGain();
-    o.connect(g); g.connect(audioCtx.destination); o.frequency.value = freq; g.gain.value = 0.0001;
-    o.start();
-    g.gain.exponentialRampToValueAtTime(0.02, audioCtx.currentTime + 0.02);
-    g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + dur);
-    setTimeout(() => { try { o.stop(); } catch (e) {} }, (dur + 0.05) * 1000);
-  }
+  function playTune(){ if(!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); const o = audioCtx.createOscillator(), g = audioCtx.createGain(); o.connect(g); g.connect(audioCtx.destination); o.type='sine'; o.frequency.value=220; g.gain.value=0.02; o.start(); osc={osc:o,gain:g}; musicToggle.textContent='Music Off'; }
+  function stopTune(){ if(osc){ try{osc.osc.stop();}catch(e){} osc=null; } musicToggle.textContent='Music On'; }
+  function spawnSoundTone(freq, dur=0.12){ if(!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); const o = audioCtx.createOscillator(), g = audioCtx.createGain(); o.connect(g); g.connect(audioCtx.destination); o.frequency.value=freq; g.gain.value=0.0001; o.start(); g.gain.exponentialRampToValueAtTime(0.02, audioCtx.currentTime + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + dur); setTimeout(()=>{ try{o.stop(); }catch(e){} }, (dur+0.05)*1000); }
 
-  function spawnTiny(text, pos) {
-    const el = document.createElement('div'); el.textContent = text; el.style.position = 'fixed'; el.style.left = (pos.x || (window.innerWidth / 2)) + 'px'; el.style.top = (pos.y || (window.innerHeight / 2)) + 'px'; el.style.pointerEvents = 'none'; el.style.zIndex = 999; el.style.color = '#ffb6c9'; el.style.fontWeight = 700; document.body.appendChild(el);
-    el.animate([{ transform: 'translateY(0)', opacity: 1 }, { transform: 'translateY(-60px)', opacity: 0 }], { duration: 800 });
-    setTimeout(() => el.remove(), 900);
-  }
+  function spawnTiny(text, pos){ const el=document.createElement('div'); el.textContent = text; el.style.position='fixed'; el.style.left = (pos.x || (window.innerWidth/2)) + 'px'; el.style.top = (pos.y || (window.innerHeight/2)) + 'px'; el.style.pointerEvents='none'; el.style.zIndex=999; el.style.color='#ffb6c9'; el.style.fontWeight=700; document.body.appendChild(el); el.animate([{transform:'translateY(0)',opacity:1},{transform:'translateY(-60px)',opacity:0}],{duration:800}); setTimeout(()=>el.remove(),900); }
 
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') menu.style.display = 'none'; });
+  document.addEventListener('keydown', (e)=> { if (e.key === 'Escape') menu.style.display='none'; });
 
-  // restore or initialize
-  if (state.room && state.room !== 'start') {
-    setTimeout(() => {
-      if (state.room === 'loading') setScreen('loading'); else setScreen(state.room);
-      if (state.room === 'room2') initRoom2();
-      if (state.room === 'room3') initQuiz();
-      if (state.room === 'room6') updateBossUI();
-    }, 50);
-  }
+  // restore / init
+  if (state.room && state.room !== 'start') { setTimeout(()=>{ if(state.room==='loading') setScreen('loading'); else setScreen(state.room); if(state.room==='room2') initRoom2(); if(state.room==='room3') initQuiz(); if(state.room==='room6') updateBossUI(); }, 50); }
 
-  document.querySelectorAll('.big-btn, .menu-btn, .small-btn').forEach(b => { b.addEventListener('mouseenter', () => spawnSoundTone(520, 0.05)); });
-  setTimeout(() => showToast("You found a small surprise: thank you for reading.", 3000), 10000);
-  document.querySelectorAll('.object, .box, .heart').forEach(el => el.setAttribute('tabindex', '0'));
+  document.querySelectorAll('.big-btn, .menu-btn, .small-btn').forEach(b=>{ b.addEventListener('mouseenter', ()=> spawnSoundTone(520, 0.05)); });
+  setTimeout(()=> showToast("A small note is ready.", 3000), 10000);
+  document.querySelectorAll('.object, .box, .heart').forEach(el=> el.setAttribute('tabindex','0'));
 
-  nameHere.textContent = PERSONAL.nickname || PERSONAL.herName;
-  finalName.textContent = PERSONAL.nickname || PERSONAL.herName;
+  nameHere.textContent = PERSONAL.nickname || PERSONAL.herName || "";
+  finalName.textContent = PERSONAL.nickname || PERSONAL.herName || "";
 
-  let fhY = 0, fhDir = 1;
-  setInterval(() => { fhY += 0.6 * fhDir; if (Math.abs(fhY) > 6) fhDir *= -1; floatingHeart.style.transform = 'translateY(' + fhY + 'px)'; }, 180);
+  let fhY=0, fhDir=1;
+  setInterval(()=>{ fhY += 0.6*fhDir; if(Math.abs(fhY)>6) fhDir *= -1; floatingHeart.style.transform = 'translateY(' + fhY + 'px)'; }, 180);
 
-  Array.from(document.querySelectorAll('[tabindex]')).forEach(el => {
-    el.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click && el.click(); }
-    });
-  });
+  Array.from(document.querySelectorAll('[tabindex]')).forEach(el=>{ el.addEventListener('keydown', (e)=>{ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click && el.click(); } }); });
 
   setInterval(save, 2000);
 })();
